@@ -1,0 +1,14 @@
+# Wii U build output
+**/build/
+**/*.o
+**/*.elf
+**/*.wps
+**/*.wms
+**/*.a
+**/*.map
+*.rpx
+*.wuhb
+/dist/
+.DS_Store
+*.swp
+*:Zone.Identifier

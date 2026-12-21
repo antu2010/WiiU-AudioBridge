@@ -1,0 +1,4 @@
+# The AudioBridge example plugins are useful for hardware testing, but are not
+# required by the two BGM apps. Use INCLUDE_EXAMPLES=1 to stage these too.
+optional: wiiu/environments/aroma/plugins/pcm_test.wps
+optional: wiiu/environments/aroma/plugins/mic_test.wps
