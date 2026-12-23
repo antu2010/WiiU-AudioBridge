@@ -3,7 +3,7 @@
 A shared audio service for Wii U [Aroma](https://aroma.foryour.cafe/) plugins. The module owns the console's audio output and microphone,
 and plugins use a small C library to play sound and read the mic, even while a game is running.
 
-Used by DiiscordU Voice and Ufin-BGM(when it releases).
+Used by DiiscordU Voice and Ufin-BGM.
 
 ## Install
 Unzip the release to the root of your SD card and reboot. This puts `homebrew_audiobridge.wms` in `wiiu/environments/aroma/modules/`.
